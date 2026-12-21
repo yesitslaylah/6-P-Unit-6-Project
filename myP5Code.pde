@@ -12,7 +12,11 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
+//candy
+rect(90, 140, 210, 100);
 
+//wrapper
+line(10, 200, 100, 250);
   
 
 }
